@@ -1,0 +1,14 @@
+{
+  "name": "Pharmalix AI Medic",
+  "short_name": "Pharmalix AI",
+  "description": "AI-powered medical assistant for health and wellness",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#8b5cf6",
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "categories": ["medical", "health", "productivity"],
+  "lang": "en-US",
+  "dir": "ltr"
+}
